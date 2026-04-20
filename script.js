@@ -65,8 +65,8 @@ function applyLanguage(lang) {
 
   // Update page title
   document.title = lang === 'en'
-    ? 'B&F | We Buy, Renovate & Sell'
-    : 'B&F | Compramos, Renovamos y Vendemos';
+    ? 'B&F | We Buy Houses Fast & Fair'
+    : 'B&F | Compramos Casas Rápido y Justo';
 }
 
 document.getElementById('langToggle').addEventListener('click', () => {
