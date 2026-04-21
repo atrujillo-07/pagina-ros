@@ -18,8 +18,8 @@ function applyPhoneNumbers() {
   document.querySelectorAll('.btn-whatsapp').forEach(btn => {
     const msg = encodeURIComponent(
       currentLang === 'en'
-        ? 'Hello, I am interested in your services'
-        : 'Hola, estoy interesado en sus servicios'
+        ? 'Hello, I am interested in selling my house'
+        : 'Hola, estoy interesado en vender mi casa'
     );
     btn.href = `https://wa.me/${WA_NUMBER}?text=${msg}`;
   });
